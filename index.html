@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <title>JavaMine</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="start" class="screen">
+    <div class="logo">⛏️ JavaMine</div>
+    <p>Um mundo de blocos para explorar e construir.</p>
+    <button id="play">Jogar</button>
+    <small>Protótipo inicial • Feito do zero</small>
+  </div>
+  <div id="hud" hidden>
+    <div class="top">JavaMine <span id="hint">WASD mover · Espaço pular · Clique colocar/remover</span></div>
+    <div id="crosshair">+</div>
+    <div id="hotbar"><span class="slot selected">🟩</span><span class="slot">🟫</span><span class="slot">🪨</span></div>
+    <div id="mobile">
+      <div class="pad"><button data-key="w">▲</button><div><button data-key="a">◀</button><button data-key="s">▼</button><button data-key="d">▶</button></div></div>
+      <div class="actions"><button id="jump">Pular</button><button id="place">Colocar</button><button id="mine">Remover</button></div>
+    </div>
+    <button id="back">Menu</button>
+  </div>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
